@@ -164,7 +164,7 @@ export default {
   },
   methods: {
     nextFile() {
-      let index = 0;
+      let index;
 
       if (this.switchModel) {
         if (this.$props.detectronFiles.indexOf(this.selectedImage) !== -1) {
